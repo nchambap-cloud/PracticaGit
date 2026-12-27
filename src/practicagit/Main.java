@@ -7,7 +7,7 @@ public class Main {
         Estudiante estudiante = new Estudiante(
                 "Estudiante",
                 20,
-                "Tecnologias de la Informacion"
+                "Desarrollo de Software - UTEQ"
         );
 
         estudiante.mostrarInformacion();
